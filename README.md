@@ -33,7 +33,7 @@ A stunning **iPhone 15 Pro** web experience recreated with **React, Three.js, GS
 1. **Clone the repository:**
 
    ```sh
-   git clone https://github.com/your-username/iphone15-clone.git
+   git clone https://github.com/mkhalidh/iphone15-web-clone.git
    cd iphone15-clone
    ```
 
