@@ -80,6 +80,20 @@ vercel deploy
 ```
 
 ---
+## Screenshots
+(Mobile X Desktop)
+![S1](public/S1.jpg)
+![S7](public/S7.jpg)
+![S2](public/S2.jpg)
+![S8](public/S8.jpg)
+![S3](public/S3.jpg)
+![S9](public/S9.jpg)
+![S4](public/S4.jpg)
+![S5](public/S5.jpg)
+![S10](public/S10.jpg)
+![S6](public/S6.jpg)
+![S11](public/S11.jpg)
+![S12](public/S12.jpg)
 
 ## 🔮 Future Enhancements
 
